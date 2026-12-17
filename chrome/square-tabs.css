@@ -1,6 +1,7 @@
 /* Photon style square tabs */
 :root {
   --tab-block-margin: 0 !important;
+  --tab-margin-margin: 0 !important;
   --tab-border-radius: 0 !important;
 }
 @media (-moz-platform: linux) {
